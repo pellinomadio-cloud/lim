@@ -1,0 +1,5 @@
+{
+  "name": "Novapay",
+  "description": "A modern digital payment application for managing your finances, inspired by popular payment apps. Users can register and view their dashboard with a starting balance.",
+  "requestFramePermissions": []
+}
